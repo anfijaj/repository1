@@ -1,0 +1,34 @@
+$kind: http-request
+url: https://restful-booker.herokuapp.com/auth
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"username\":\"admin\",\r
+
+    \    \"password\":\"password123\"\r
+
+    \r
+
+    }"
+scripts:
+  - type: afterResponse
+    code: "\r
+
+      var jsonData = pm.response.json();\r
+
+      pm.environment.set(\"b_token\", jsonData.token);\r
+
+      \r
+
+      pm.test(\"Status code is 200\", function () {\r
+
+      \    pm.response.to.have.status(200);\r
+
+      });"
+    language: text/javascript
+settings: {}
+order: 4000

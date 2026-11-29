@@ -1,12 +1,31 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="4.383063000000082">
-<testsuite name="PartAssign5\readexcel.spec.js" timestamp="2026-11-22T05:09:05.493Z" hostname="" tests="1" failures="0" skipped="0" time="0.548" errors="0">
-<testcase name="Read login data from Excel" classname="PartAssign5\readexcel.spec.js" time="0.548">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="1" time="14.740921000000089">
+<testsuite name="POM3Assign\ecommerce.spec.js" timestamp="2026-11-26T16:09:35.910Z" hostname="" tests="1" failures="0" skipped="0" time="13.168" errors="1">
+<testcase name="End to End E-Commerce Guest Checkout" classname="POM3Assign\ecommerce.spec.js" time="13.168">
 <system-out>
-<![CDATA[Name :Anu,Age :25,City :Kannur
-Name :Manu,Age :35,City :Thrissur
-Name :Sanu,Age :15,City :Kochi
+<![CDATA[
+[[ATTACHMENT|test-results\POM3Assign-ecommerce-End-to-End-E-Commerce-Guest-Checkout\error-context.md]]
 ]]>
 </system-out>
+<error message="page.waitForSelector: selector: expected string, got undefined" type="Error">
+<![CDATA[  POM3Assign\ecommerce.spec.js:10:1 › End to End E-Commerce Guest Checkout ─────────────────────────
+
+    Error: page.waitForSelector: selector: expected string, got undefined
+
+       at POM3Assign\HomePage.js:27
+
+      25 |    async selectProduct(productName) {
+      26 |
+    > 27 |      await this.page.waitForSelector(this.productList);
+         |                      ^
+      28 |         const productList = await this.page.$$(this.productList);
+      29 |         for(const product of productList){
+      30 |             if(productName == await product.textContent()){
+        at HomePage.selectProduct (C:\Playwright\tests\POM3Assign\HomePage.js:27:22)
+        at C:\Playwright\tests\POM3Assign\ecommerce.spec.js:29:20
+
+    Error Context: ..\test-results\POM3Assign-ecommerce-End-to-End-E-Commerce-Guest-Checkout\error-context.md
+]]>
+</error>
 </testcase>
 </testsuite>
 </testsuites>

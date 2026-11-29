@@ -1,0 +1,6 @@
+$kind: collection
+description: Postman Tutorial
+variables:
+  - key: auth_password_0p46
+    secret: true
+    disabled: false

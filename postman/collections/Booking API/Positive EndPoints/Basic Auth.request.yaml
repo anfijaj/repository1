@@ -1,0 +1,10 @@
+$kind: http-request
+url: http://postman-echo.com/basic-auth
+method: GET
+auth:
+  type: basic
+  credentials:
+    username: testerstalk
+    password: "{{auth_password_0p46}}"
+settings: {}
+order: 15000

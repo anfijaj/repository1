@@ -1,0 +1,13 @@
+$kind: http-request
+url: https://restful-booker.herokuapp.com/booking
+method: GET
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Verify Status code is 200\", function () {\r
+
+      \    pm.response.to.have.status(200);\r
+
+      });"
+    language: text/javascript
+settings: {}
+order: 1000

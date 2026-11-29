@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://postman-echo.com/cookies/delete?skill1
+method: GET
+queryParams:
+  skill1: null
+settings: {}
+order: 14000

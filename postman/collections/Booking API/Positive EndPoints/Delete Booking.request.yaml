@@ -1,0 +1,16 @@
+$kind: http-request
+url: https://restful-booker.herokuapp.com/booking/{{b_id}}
+method: DELETE
+headers:
+  Content-Type: application/json
+  Cookie: token={{b_token}}
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Status code is 201\", function () {\r
+
+      \    pm.response.to.have.status(201);\r
+
+      });"
+    language: text/javascript
+settings: {}
+order: 7000

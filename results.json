@@ -60,7 +60,7 @@
           "video": "off",
           "_optionContextReuseMode": "when-possible",
           "_optionConnectOptions": {
-            "wsEndpoint": "ws://127.0.0.1:54484/3b89f2a9f5483131272ad42b6f0176c1"
+            "wsEndpoint": "ws://127.0.0.1:54730/45b7eb7bd8b0785740e17ea0e365fc70"
           }
         },
         "dependencies": [],
@@ -111,14 +111,14 @@
   },
   "suites": [
     {
-      "title": "PartAssign5\\readexcel.spec.js",
-      "file": "PartAssign5/readexcel.spec.js",
+      "title": "POM3Assign\\ecommerce.spec.js",
+      "file": "POM3Assign/ecommerce.spec.js",
       "column": 0,
       "line": 0,
       "specs": [
         {
-          "title": "Read login data from Excel",
-          "ok": true,
+          "title": "End to End E-Commerce Guest Checkout",
+          "ok": false,
           "tags": [],
           "tests": [
             {
@@ -129,35 +129,55 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 4,
+                  "workerIndex": 6,
                   "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 548,
-                  "errors": [],
-                  "stdout": [
-                    {
-                      "text": "Name :Anu,Age :25,City :Kannur\n"
+                  "status": "failed",
+                  "duration": 13168,
+                  "error": {
+                    "message": "Error: page.waitForSelector: selector: expected string, got undefined",
+                    "stack": "Error: page.waitForSelector: selector: expected string, got undefined\n    at HomePage.selectProduct (C:\\Playwright\\tests\\POM3Assign\\HomePage.js:27:22)\n    at C:\\Playwright\\tests\\POM3Assign\\ecommerce.spec.js:29:20",
+                    "location": {
+                      "file": "C:\\Playwright\\tests\\POM3Assign\\HomePage.js",
+                      "column": 22,
+                      "line": 27
                     },
+                    "snippet": "\u001b[90m   at \u001b[39mPOM3Assign\\HomePage.js:27\n\n \u001b[90m 25 |\u001b[39m    \u001b[36masync\u001b[39m selectProduct(productName) {\n \u001b[90m 26 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m      \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForSelector(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mproductList)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m         \u001b[36mconst\u001b[39m productList \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39m$$(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mproductList)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m         \u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m product \u001b[36mof\u001b[39m productList){\n \u001b[90m 30 |\u001b[39m             \u001b[36mif\u001b[39m(productName \u001b[33m==\u001b[39m \u001b[36mawait\u001b[39m product\u001b[33m.\u001b[39mtextContent()){"
+                  },
+                  "errors": [
                     {
-                      "text": "Name :Manu,Age :35,City :Thrissur\n"
-                    },
-                    {
-                      "text": "Name :Sanu,Age :15,City :Kochi\n"
+                      "location": {
+                        "file": "C:\\Playwright\\tests\\POM3Assign\\HomePage.js",
+                        "column": 22,
+                        "line": 27
+                      },
+                      "message": "Error: page.waitForSelector: selector: expected string, got undefined\n\n\u001b[90m   at \u001b[39mPOM3Assign\\HomePage.js:27\n\n \u001b[90m 25 |\u001b[39m    \u001b[36masync\u001b[39m selectProduct(productName) {\n \u001b[90m 26 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m      \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForSelector(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mproductList)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m         \u001b[36mconst\u001b[39m productList \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39m$$(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mproductList)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m         \u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m product \u001b[36mof\u001b[39m productList){\n \u001b[90m 30 |\u001b[39m             \u001b[36mif\u001b[39m(productName \u001b[33m==\u001b[39m \u001b[36mawait\u001b[39m product\u001b[33m.\u001b[39mtextContent()){\n\u001b[2m    at HomePage.selectProduct (C:\\Playwright\\tests\\POM3Assign\\HomePage.js:27:22)\u001b[22m\n\u001b[2m    at C:\\Playwright\\tests\\POM3Assign\\ecommerce.spec.js:29:20\u001b[22m"
                     }
                   ],
+                  "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-22T05:09:07.201Z",
+                  "startTime": "2026-11-26T16:09:36.383Z",
                   "annotations": [],
-                  "attachments": []
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Playwright\\test-results\\POM3Assign-ecommerce-End-to-End-E-Commerce-Guest-Checkout\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Playwright\\tests\\POM3Assign\\HomePage.js",
+                    "column": 22,
+                    "line": 27
+                  }
                 }
               ],
-              "status": "expected"
+              "status": "unexpected"
             }
           ],
-          "id": "0d42190109859d47e05c-48690890e9e0db707321",
-          "file": "PartAssign5/readexcel.spec.js",
-          "line": 3,
+          "id": "76d5a900e1cb104ff89a-4695b090eda77fa565e1",
+          "file": "POM3Assign/ecommerce.spec.js",
+          "line": 10,
           "column": 1
         }
       ]
@@ -165,11 +185,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-22T05:09:03.857Z",
-    "duration": 4383.063000000082,
-    "expected": 1,
+    "startTime": "2026-11-26T16:09:35.231Z",
+    "duration": 14740.92100000009,
+    "expected": 0,
     "skipped": 0,
-    "unexpected": 0,
+    "unexpected": 1,
     "flaky": 0
   }
 }
