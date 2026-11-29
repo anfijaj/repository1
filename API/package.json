@@ -1,0 +1,18 @@
+{
+  "name": "api",
+  "version": "1.0.0",
+  "description": "Playwright API Testing",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "@playwright/test": "^1.0.0",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.15.0",
+    "dotenv": "^18.0.10"
+  },
+  "dependencies": {
+    "luxon": "^3.7.2"
+  }
+}

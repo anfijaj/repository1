@@ -1,0 +1,8 @@
+$kind: http-request
+url: http://postman-echo.com/cookies/set?skill1=postman api testing by testers talk&skill2=rest assured by testers talk
+method: GET
+queryParams:
+  skill1: postman api testing by testers talk
+  skill2: rest assured by testers talk
+settings: {}
+order: 12000

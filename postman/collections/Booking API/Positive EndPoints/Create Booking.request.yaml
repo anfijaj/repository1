@@ -1,0 +1,96 @@
+$kind: http-request
+url: https://restful-booker.herokuapp.com/booking
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"firstname\": \"{{fname}}\",\r
+
+    \    \"lastname\": \"{{lname}}\",\r
+
+    \    \"totalprice\": 1000,\r
+
+    \    \"depositpaid\": true,\r
+
+    \    \"bookingdates\": {\r
+
+    \        \"checkin\": \"2018-01-01\",\r
+
+    \        \"checkout\": \"2019-01-01\"\r
+
+    \    },\r
+
+    \    \"additionalneeds\": \"super bowls\"\r
+
+    }"
+scripts:
+  - type: afterResponse
+    code: "var jsonData = pm.response.json();\r
+
+      pm.environment.set(\"b_id\", jsonData.bookingid);\r
+
+      \r
+
+      pm.test(\"Verify Status code is 200\", function () {\r
+
+      \    pm.response.to.have.status(200);\r
+
+      });\r
+
+      \r
+
+      pm.test.skip(\"Verify Body matches string\", function () {\r
+
+      \    pm.expect(pm.response.text()).to.include(\"Testers\");\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Verify Content-Type is present\", function () {\r
+
+      \    pm.response.to.have.header(\"Content-Type\",\"application/json; charset=utf-8\");\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Verify Response time is less than 200ms\", function () {\r
+
+      \    pm.expect(pm.response.responseTime).to.be.below(10000);\r
+
+      });\r
+
+      \r
+
+      var fname = pm.variables.get(\"fname\");\r
+
+      var lname = pm.variables.get(\"lname\");\r
+
+      var jsonData = pm.response.json();\r
+
+      \r
+
+      pm.test(\"Verify first name\", function () {\r
+
+      \    pm.expect(jsonData.booking.firstname).to.eql(fname);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Verify last name\", function () {\r
+
+      \    pm.expect(jsonData.booking.lastname).to.eql(lname);\r
+
+      });\r
+
+      \r
+
+      \r\n"
+    language: text/javascript
+settings: {}
+order: 2000

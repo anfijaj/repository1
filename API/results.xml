@@ -1,0 +1,20 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="3.0426239999999525">
+<testsuite name="postApiDynamic.spec.js" timestamp="2026-11-25T16:47:32.646Z" hostname="" tests="1" failures="0" skipped="0" time="1.245" errors="0">
+<testcase name="Dynamic JSON" classname="postApiDynamic.spec.js" time="1.245">
+<system-out>
+<![CDATA[{
+  bookingid: [33m3602[39m,
+  booking: {
+    firstname: [32m'Santino'[39m,
+    lastname: [32m'Stark'[39m,
+    totalprice: [33m342[39m,
+    depositpaid: [33mtrue[39m,
+    bookingdates: { checkin: [32m'2026-11-25'[39m, checkout: [32m'2026-11-26'[39m },
+    additionalneeds: [32m'breakfast'[39m
+  }
+}
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,39 @@
+$kind: http-request
+url: https://restful-booker.herokuapp.com/booking/{{b_id}}
+method: PUT
+headers:
+  Content-Type: application/json
+  Cookie: token={{b_token}}
+body:
+  type: json
+  content: "{\r
+
+    \    \"firstname\": \"Specflow\",\r
+
+    \    \"lastname\": \"Selenium C#\",\r
+
+    \    \"totalprice\": 111,\r
+
+    \    \"depositpaid\": true,\r
+
+    \    \"bookingdates\": {\r
+
+    \        \"checkin\": \"2018-01-01\",\r
+
+    \        \"checkout\": \"2019-01-01\"\r
+
+    \    },\r
+
+    \    \"additionalneeds\": \"super bowls\"\r
+
+    }"
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Status code is 200\", function () {\r
+
+      \    pm.response.to.have.status(200);\r
+
+      });"
+    language: text/javascript
+settings: {}
+order: 5000

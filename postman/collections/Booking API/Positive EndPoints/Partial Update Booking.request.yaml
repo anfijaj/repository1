@@ -1,0 +1,23 @@
+$kind: http-request
+url: https://restful-booker.herokuapp.com/booking/{{b_id}}
+method: PATCH
+headers:
+  Content-Type: application/json
+  Cookie: token={{b_token}}
+body:
+  type: json
+  content: "{\r
+
+    \    \"firstname\": \"Testers Talk\"\r
+
+    }"
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Status code is 200\", function () {\r
+
+      \    pm.response.to.have.status(200);\r
+
+      });"
+    language: text/javascript
+settings: {}
+order: 6000

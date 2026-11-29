@@ -1,0 +1,11 @@
+{
+  bookingid: 3602,
+  booking: {
+    firstname: 'Santino',
+    lastname: 'Stark',
+    totalprice: 342,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-11-25', checkout: '2026-11-26' },
+    additionalneeds: 'breakfast'
+  }
+}

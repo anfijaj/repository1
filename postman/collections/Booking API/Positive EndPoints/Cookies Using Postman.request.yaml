@@ -1,0 +1,5 @@
+$kind: http-request
+url: http://postman-echo.com/cookies/set
+method: GET
+settings: {}
+order: 11000

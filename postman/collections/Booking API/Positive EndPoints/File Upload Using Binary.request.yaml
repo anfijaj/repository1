@@ -1,0 +1,10 @@
+$kind: http-request
+url: http://postman-echo.com/post
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: file
+  content: {}
+settings: {}
+order: 10000
